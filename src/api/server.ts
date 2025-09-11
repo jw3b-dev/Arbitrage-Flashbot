@@ -98,7 +98,7 @@ export class APIServer {
       const privateKey = process.env.PRIVATE_KEY;
       const alchemyApiKey = process.env.ALCHEMY_API_KEY;
       
-      this.isDemoMode = false; // Force production mode for advanced UI
+      this.isDemoMode = process.env.FORCE_DEMO_MODE === 'true' ? true : false; // Use demo mode if specified in env
       
       // Initialize flash loan services for all modes
       this.flashLoanProviderService = new FlashLoanProviderService();
