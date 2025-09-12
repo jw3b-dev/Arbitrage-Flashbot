@@ -159,15 +159,15 @@ class ArbitrageApp {
         `;
         
         opportunities.forEach(opp => {
-            const profitClass = opp.profit_percentage > 0 ? 'profit-positive' : 'profit-negative';
+            const profitClass = opp.profitPercentage > 0 ? 'profit-positive' : 'profit-negative';
             html += `
                 <tr>
-                    <td><strong>${opp.token_a || 'N/A'} / ${opp.token_b || 'N/A'}</strong></td>
-                    <td>${opp.protocol_a || opp.source_a || 'N/A'}</td>
-                    <td>${opp.protocol_b || opp.source_b || 'N/A'}</td>
-                    <td>$${parseFloat(opp.price_a || 0).toFixed(4)}</td>
-                    <td>$${parseFloat(opp.price_b || 0).toFixed(4)}</td>
-                    <td><span class="${profitClass}">${(opp.profit_percentage || 0).toFixed(2)}%</span></td>
+                    <td><strong>${opp.tokenA || 'N/A'} / ${opp.tokenB || 'N/A'}</strong></td>
+                    <td>${opp.dexA?.name || 'N/A'}</td>
+                    <td>${opp.dexB?.name || 'N/A'}</td>
+                    <td>$${parseFloat(opp.dexA?.priceA || 0).toFixed(4)}</td>
+                    <td>$${parseFloat(opp.dexB?.priceB || 0).toFixed(4)}</td>
+                    <td><span class="${profitClass}">${(opp.profitPercentage || 0).toFixed(2)}%</span></td>
                     <td><span class="network-badge network-${opp.network || 'ethereum'}">${opp.network || 'ethereum'}</span></td>
                     <td>
                         <button class="btn btn-sm" onclick="app.analyzeOpportunity('${opp.id || Math.random()}')">
