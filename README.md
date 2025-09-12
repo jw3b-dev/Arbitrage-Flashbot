@@ -4,7 +4,7 @@ A comprehensive, production-ready arbitrage trading system featuring flash loan 
 
 ## 🌟 Live Demo
 
-**Production Dashboard**: https://3000-i1mgqyt1ey3fe1w45gozt-6532622b.e2b.dev
+**Production Dashboard**: http://16.171.1.186:3000
 
 **GitHub Repository**: https://github.com/Web3ByVirtuAI/Arbitrage-Flashbot
 
@@ -255,8 +255,8 @@ This software is for educational and research purposes. Arbitrage trading carrie
 ## 📞 Support
 
 - **GitHub Issues**: [Create an issue](https://github.com/Web3ByVirtuAI/Arbitrage-Flashbot/issues)
-- **Documentation**: Check the `/docs` folder
-- **API Reference**: Available at `/api` endpoint
+- **Documentation**: See API_SETUP_GUIDE.md and RPC_OPTIMIZATION.md
+- **API Reference**: Available at `/api` endpoint when server is running
 
 ---
 
