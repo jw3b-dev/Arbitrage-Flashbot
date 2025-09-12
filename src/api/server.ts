@@ -52,8 +52,8 @@ export class APIServer {
   }
 
   private setupMiddleware(): void {
-    // Security
-    this.app.use(helmet());
+    // Security - Helmet disabled to allow external scripts (axios, Chart.js)
+    // this.app.use(helmet());
     
     // CORS
     this.app.use(cors({
